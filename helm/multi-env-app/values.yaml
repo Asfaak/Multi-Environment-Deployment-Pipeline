@@ -1,0 +1,14 @@
+replicaCount: 1
+
+image:
+  repository: dockerhub_user/multi-env-app
+  pullPolicy: IfNotPresent
+  tag: "latest"
+
+service:
+  type: ClusterIP
+  port: 5000
+
+env:
+  APP_ENV: default
+  LOG_LEVEL: info

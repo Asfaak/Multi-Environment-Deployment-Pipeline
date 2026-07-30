@@ -1,0 +1,5 @@
+replicaCount: 3
+
+env:
+  APP_ENV: prod
+  LOG_LEVEL: warning
