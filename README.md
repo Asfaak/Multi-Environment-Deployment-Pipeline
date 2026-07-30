@@ -1,6 +1,6 @@
 # Multi-Environment CI/CD Pipeline
 
-![CI/CD Workflow Status](https://github.com/ameenabdulasfak/multi-env-pipeline/actions/workflows/deploy.yml/badge.svg)
+![CI/CD Workflow Status](https://github.com/Asfaak/Multi-Environment-Deployment-Pipeline/actions/workflows/deploy.yml/badge.svg)
 
 A production-grade sample project demonstrating **Multi-Environment Deployment** with GitHub Actions, Docker, Pytest, and optional Kubernetes/Helm configuration.
 
@@ -68,7 +68,7 @@ git init
 git checkout -b develop
 git add .
 git commit -m "feat: initial multi-environment setup"
-git remote add origin https://github.com/ameenabdulasfak/multi-env-pipeline.git
+git remote add origin https://github.com/Asfaak/Multi-Environment-Deployment-Pipeline.git
 git push -u origin develop
 
 # Create main branch
